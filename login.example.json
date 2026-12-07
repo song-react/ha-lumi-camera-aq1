@@ -1,0 +1,6 @@
+{
+  "region": "YOUR_MI_REGION",
+  "device_id": "YOUR_G1_DID",
+  "user_id": "YOUR_MI_ACCOUNT_ID",
+  "pass_token": "YOUR_MI_ACCOUNT_PASS_TOKEN"
+}

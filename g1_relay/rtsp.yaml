@@ -1,0 +1,14 @@
+api:
+  listen: ""
+rtsp:
+  listen: "127.0.0.1:28556"
+webrtc:
+  listen: ""
+exec:
+  allow_paths:
+    - /opt/g1/dewarp.sh
+streams:
+  g1: []
+  g1-wide: 'exec:/opt/g1/dewarp.sh {output}#killsignal=15#killtimeout=3'
+log:
+  level: warn

@@ -1,0 +1,9 @@
+/g1_relay/sdk/*
+!/g1_relay/sdk/README.md
+relay.json
+login.json
+__pycache__/
+*.pyc
+*.tar
+*.tar.gz
+*.zip

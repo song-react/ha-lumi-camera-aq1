@@ -1,0 +1,9 @@
+{
+  "region": "YOUR_MI_REGION",
+  "device_id": "YOUR_G1_DID",
+  "app_session": {
+    "user_id": "YOUR_MI_ACCOUNT_ID",
+    "cookies": "YOUR_XIAOMIIO_SERVICE_COOKIES",
+    "security": "YOUR_SESSION_SECURITY_IN_BASE64"
+  }
+}

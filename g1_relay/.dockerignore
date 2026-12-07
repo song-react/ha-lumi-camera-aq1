@@ -1,0 +1,10 @@
+sdk/
+**/*.so
+**/*.so.*
+**/relay.json
+**/login.json
+**/__pycache__
+**/*.pyc
+**/*.tar
+**/*.tar.gz
+**/*.zip

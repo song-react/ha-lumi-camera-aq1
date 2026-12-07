@@ -1,0 +1,11 @@
+name: lumi.camera.aq1 Relay for Home Assistant
+description: Aqara G1 live audio and dewarped video for Home Assistant OS.
+url: https://github.com/song-react/ha-lumi-camera-aq1
+version: "0.2.1"
+slug: g1_relay
+arch:
+  - aarch64
+  - amd64
+startup: services
+boot: auto
+host_network: true
